@@ -1,1 +1,2 @@
 ![Energy Cells](https://www.dropbox.com/s/90k21ni485dqa1n/EnergyCells.png?raw=1)
+![](https://www.dropbox.com/s/17souuxvgzzkvzo/Iron_Cell.gif?raw=1)![](https://www.dropbox.com/s/tl8nelltn8d701h/Gold_Cell.gif?raw=1)![](https://www.dropbox.com/s/6twm8zv5p7kd01u/Diamond_Cell.gif?raw=1)![](https://www.dropbox.com/s/i5v7lm9ldku4q2g/Emerald_Cell.gif?raw=1)
